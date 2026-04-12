@@ -74,7 +74,7 @@ File: `.minecraft/config/genderbub/genderbub.json`
 }
 ```
 
-### Примеры
+### Examples
 <details><summary><b>Add a mob to enabledMobs</b></summary>
 
 ```
