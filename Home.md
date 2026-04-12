@@ -12,11 +12,11 @@ GenderBub adds gender to animals and villagers. Each animal receives a random ge
 
 ## Integration with other mods
 
-| Mod | Description |
-|-----|-------------|
-| <img src="https://media.forgecdn.net/avatars/thumbnails/207/323/64/64/636965628804677340.png" width="24" align="top"> **[Jade](https://www.curseforge.com/minecraft/mc-mods/jade)** | When Jade is installed, gender information appears directly in the tooltip when hovering over a mob, if you already know the gender. |
-| <img src="https://media.forgecdn.net/avatars/thumbnails/1198/547/64/64/638774805203022090.png" width="24" align="top"> **[Naturalist](https://www.curseforge.com/minecraft/mc-mods/naturalist)** | Lion: male (has mane), female (no mane), cub has no gender until grown |
-| <img src="https://media.forgecdn.net/avatars/thumbnails/1729/618/64/64/639100640014276120.png" width="24" align="top"> **[Primal](https://www.curseforge.com/minecraft/mc-mods/mod-primal)** | Lion: male (has mane), female (no mane) |
+| Link | Name | Description |
+|---|---|---|
+| <a href="https://www.curseforge.com/minecraft/mc-mods/jade"><img src="https://media.forgecdn.net/avatars/thumbnails/207/323/64/64/636965628804677340.png" width="64" height="64"></a> | **Jade** | When Jade is installed, gender information appears directly in the tooltip when hovering over a mob, if you already know the gender. |
+| <a href="https://www.curseforge.com/minecraft/mc-mods/naturalist"><img src="https://media.forgecdn.net/avatars/thumbnails/1198/547/64/64/638774805203022090.png" width="64" height="64"></a> | **Naturalist** | Lion: male (has mane), female (no mane), cub has no gender until grown. |
+| <a href="https://www.curseforge.com/minecraft/mc-mods/mod-primal"><img src="https://media.forgecdn.net/avatars/thumbnails/1729/618/64/64/639100640014276120.png" width="64" height="64"></a> | **Primal** | Lion: male (has mane), female (no mane). |
 
 ## Magnifying Glass
 
