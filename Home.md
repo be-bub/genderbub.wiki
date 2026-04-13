@@ -41,7 +41,7 @@ File: `.minecraft/config/genderbub/genderbub.json`
 | ---------------------- |------- |------------------------------------------------- |
 | maleChance             |45      |Male chance (0-50)                                |
 | femaleChance           |45      |Female chance (0-50)                              |
-| displayRadius          |24      |Icon display radius (0-256). 0 = only when aiming |
+| displayRadius          |24      |Icon display radius (0-256)                       |
 | allowMaleMaleBreed     |false   |Allow male-male breeding                          |
 | allowFemaleFemaleBreed |false   |Allow female-female breeding                      |
 | allowSterileBreed      |false   |Allow sterile breeding                            |
