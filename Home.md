@@ -36,24 +36,24 @@ File: `.minecraft/config/genderbub/genderbub.json`
 
 ```
 {
-"settings": {
-"maleChance": 45,
-"femaleChance": 45,
-"displayRadius": 24,
-"hideWithJade": true,
-"requireScanner": true,
-"syncConfigRules": false,
-"allowMaleMaleBreed": false,
-"allowFemaleFemaleBreed": false,
-"allowSterileBreed": false,
-"enableVillagers": true,
-"keepVillagerGender": true,
-"enabledMobs": [],
-"genderOnlyMobs": []
-},
-"interactions": [],
-"eggRules": [],
-"autoScanComplete": false
+  "settings": {
+    "maleChance": 45,
+    "femaleChance": 45,
+    "displayRadius": 24,
+    "hideWithJade": true,
+    "requireScanner": true,
+    "syncConfigRules": false,
+    "allowMaleMaleBreed": false,
+    "allowFemaleFemaleBreed": false,
+    "allowSterileBreed": false,
+    "enableVillagers": true,
+    "keepVillagerGender": true,
+    "enabledMobs": [],
+    "genderOnlyMobs": []
+  },
+  "interactions": [],
+  "eggRules": [],
+  "autoScanComplete": false
 }
 ```
 
