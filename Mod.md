@@ -1,6 +1,3 @@
-# GenderBub Wiki
-GenderBub is a mod for Minecraft that adds gender, sterility, and related reproduction mechanics to animals, villagers, and some modded mobs, as well as the ability to block certain interactions.
-
 ## Commands
 
 ### Server Commands (OP Level 2)
