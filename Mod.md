@@ -73,11 +73,18 @@ File: `.minecraft/config/genderbub/genderbub.json`
 | genderOnlyMobs | [] | Gender only, no breeding restrictions |
 | autoScanComplete | false | Automatic mob scanning on first launch |
 
-**Sterile chance**  
-Calculated automatically. By default 45% male and 45% female — the remaining 10% is split equally: 5% of males will be sterile and 5% of females will be sterile. If you set 50% male and 50% female there will be no chance for sterility, and mobs will not receive sterility.
+**Sterile chance**
 
-**Gender-only mobs**  
-Mobs in `genderOnlyMobs` never receive sterility. To work, the mob must be added to both `genderOnlyMobs` and `enabledMobs`.
+> Calculated automatically. Sterile chance is `50 - chance` for each gender separately. Example: setting 45% male gives 45% normal male and 5% sterile male. Setting 0% male disables male entirely (no normal, no sterile). Setting 50% male gives 50% normal male and 0% sterile male. Setting 0% for both genders results in no gender assigned at all.
+
+**Gender-only mobs**
+
+> Mobs in `genderOnlyMobs` receive gender but never sterility and have no breeding restrictions. The mob must be added to both `genderOnlyMobs` and `enabledMobs`.
+
+**Sync ConfigRules**
+
+> Enable this if your client config differs from the server config. It ensures the server validates interactions, preventing phantom items. For example, if the server blocks milking male cows but your client allows it, you would get a phantom milk bucket that appears in your inventory but cannot be used and disappears on inventory update. However, syncing may cause some interaction sounds to be lost (e.g., milking sound may not play). Keep disabled if your config matches the server.
+## Commands
 
 ## Examples
 
