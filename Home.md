@@ -2,6 +2,22 @@
 
 GenderBub is a mod for Minecraft that adds gender, sterility, and related reproduction mechanics to animals, villagers, and some modded mobs, as well as the ability to block certain interactions.
 
-## Navigation
 [![Mod Documentation](https://img.shields.io/badge/Mod_Documentation-4A90D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/be-bub/genderbub/wiki/Mod)
 [![Resource Pack Documentation](https://img.shields.io/badge/Resource_Pack_Documentation-2EA043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/be-bub/genderbub/wiki/Resource-Pack)
+
+# Version Support
+
+| Game Version | Support Status | Mod Loader |
+|--------------|----------------|------------|
+| **1.20.1**   | Full support | Forge |
+| **1.21.1**   | Full support | NeoForge |
+| Not yet   | Not yet | Fabric |
+
+# Active Development
+
+> Here I will write my ideas so you can see what is currently in development and what I couldn't implement. This will help me show what I'm working on, and it will be easier for you to understand whether your ideas are already in progress or have been implemented.
+
+| Status | Description |
+|--------|-------------|
+| In progress | Improve the egg detection and egg-laying reset system for chickens and similar mobs. |
+| In progress | Improve the config structure and add an in-game config menu. |
