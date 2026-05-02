@@ -1,3 +1,11 @@
+# Magnifying Glass
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/be-bub/genderbub/1.0.0-1.0.3/source/craft.png" width="350"></td>
+    <td><strong>Main hand</strong> — shows gender in HUD on hover<br><strong>Offhand</strong> — HUD + icon above mobs within radius<br><br><strong>Command:</strong> <code>/give @s genderbub:magnifying_glass</code></td>
+  </tr>
+</table>
+
 # Commands
 
 ### Server Commands (OP Level 2)
