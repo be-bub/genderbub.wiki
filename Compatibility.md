@@ -1,5 +1,3 @@
-# Integration
-
 > Mod automatically detects and displays genders for creatures from supported mods. However, some mods may require manual configuration for proper integration.
 Below is the list of mods that are already properly configured. They correctly display and assign genders without any additional setup.
 
