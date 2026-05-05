@@ -1,5 +1,4 @@
-> Mod automatically detects and displays genders for creatures from supported mods. However, some mods may require manual configuration for proper integration.
-Below is the list of mods that are already properly configured. They correctly display and assign genders without any additional setup.
+> The mod works with all mobs that extend the Animal class. However, some mobs require a special approach for gender detection. Below is the list of mods that are already properly configured
 
 | Mod | Links | Description |
 |:---|:---:|---|
