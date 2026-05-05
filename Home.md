@@ -4,7 +4,7 @@ GenderBub is a mod for Minecraft that adds gender, sterility, and related reprod
 
 [![Mod Documentation](https://img.shields.io/badge/Mod_Documentation-1A1C20?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/be-bub/genderbub/wiki/Mod)
 [![Resource Pack Documentation](https://img.shields.io/badge/Resource_Pack_Documentation-1A1C20?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/be-bub/genderbub/wiki/Resource-Pack)
-[![Compatibility](https://img.shields.io/badge/Compatibility-1A1C20?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/be-bub/genderbub/wiki/Integration)
+[![Compatibility](https://img.shields.io/badge/Compatibility-1A1C20?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/be-bub/genderbub/wiki/Compatibility)
 
 # Version Support
 
