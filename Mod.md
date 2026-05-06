@@ -1,3 +1,15 @@
+## Online Config Editor
+
+Your config file got too long? Or you just find it tedious to edit manually?
+Try the **[Online Config Editor](https://be-bub.github.io/genderbub/)**
+
+1. Upload your `genderbub.json`
+2. Edit everything visually (checkboxes, number fields, add/remove mobs and items)
+3. Copy or download the edited file
+4. Replace the old config
+
+Everything works in your browser. No data is sent anywhere.
+
 # Magnifying Glass
 <table>
   <tr>
