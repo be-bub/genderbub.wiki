@@ -18,7 +18,16 @@ GenderBub is a mod for Minecraft that adds gender, sterility, and related reprod
 
 > Here I will write my ideas so you can see what is currently in development and what I couldn't implement. This will help me show what I'm working on, and it will be easier for you to understand whether your ideas are already in progress or have been implemented.
 
+## In Progress
+
 | Status | Description |
 |--------|-------------|
-| 2.0.2 | Improve the egg detection and egg-laying reset system for chickens and similar mobs. |
-| In progress | Improve and simplify the config structure, add in-game config menu support. |
+| In progress | Create in-game settings menu |
+| Planned | Fabric version support |
+
+## Completed
+
+| Version | Description |
+|---------|-------------|
+| 2.0.2 | Improve the egg detection and egg-laying reset system for chickens and similar mobs |
+| none | Online config editor, edit genderbub.json visually in your browser |
