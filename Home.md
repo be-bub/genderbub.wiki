@@ -22,7 +22,6 @@ GenderBub is a mod for Minecraft that adds gender, sterility, and related reprod
 
 | Status | Description |
 |--------|-------------|
-| In progress | Create in-game settings menu |
 | Planned | Fabric version support |
 
 ## Completed
