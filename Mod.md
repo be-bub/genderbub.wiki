@@ -1,7 +1,7 @@
 ## Online Config Editor
 
 Your config file got too long? Or you just find it tedious to edit manually?
-Try the **[Online Config Editor](https://be-bub.github.io/genderbub/)**
+Try the **[Online Config Editor](https://be-bub.github.io/bub-hub/)**
 
 1. Upload your `genderbub.json`
 2. Edit everything visually (checkboxes, number fields, add/remove mobs and items)
