@@ -13,3 +13,11 @@ GenderBub is a mod for Minecraft that adds gender, sterility, and related reprod
 | **1.20.1**   | Full support | Forge |
 | **1.21.1**   | Full support | NeoForge |
 | Not yet   | Not yet | Fabric |
+
+---
+
+# Known Issues
+
+| Version | Issue | Status |
+|----------|-------|--------|
+| **1.21.1** | Baby animals always appear with orange color | Will be fixed in next update |
