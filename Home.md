@@ -20,5 +20,4 @@ GenderBub is a mod for Minecraft that adds gender, sterility, and related reprod
 
 | Version | Issue | Status |
 |----------|-------|--------|
-| **1.21.1** | Baby animals always appear with orange color | Will be fixed in next update |
-| **BOTH** | Possible issue with gender assignment for baby lions from Naturalist and Primal mods | Will be fixed in next update |
+||||
