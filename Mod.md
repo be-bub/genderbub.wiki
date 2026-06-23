@@ -25,7 +25,7 @@ Everything works in your browser. No data is sent anywhere.
 | Command | Values | Description |
 | ------- | ------ | ----------- |
 | /bub server reload | - | Reload server config |
-| /bub server integration| - | Reload integration rules from config files |
+| /bub server integration| reload, default | Reload integration rules from config files |
 | /bub server scan | - | Scan and add new mobs |
 | /bub server default | - | Reset server config to default |
 | /bub server maleChance | 0-50, default | Set male chance |
